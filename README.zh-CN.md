@@ -1,41 +1,41 @@
-# RootSeeker (`xialuyu5-oss`)
+[![RootSeeker · 独立开发者 · @xialuyu5-oss](assets/observatory.webp)](https://crazysop.github.io/?lang=zh-CN)
 
-[English](README.md) | **简体中文** | [日本語](README.ja.md)
+<p align="center"><a href="https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.md">English</a> · <b>简体中文</b> · <a href="https://github.com/xialuyu5-oss/xialuyu5-oss/blob/main/README.ja.md">日本語</a> · <a href="https://crazysop.github.io/?lang=zh-CN"><b>作品集</b></a></p>
 
-好奇的探索者 · 专注纯 Rust 系统工程、媒体工具、AI 隐私指南与多语言交互式科普/手册项目。
+<p align="center"><strong>为了让你少点两下鼠标，我能写两天代码。</strong><br>至于那座 <a href="https://xialuyu5-oss.github.io/zhixu-ai-museum/">AI 科技馆</a>，纯粹是因为好玩。</p>
 
-> **协作说明**：这些开源项目由维护者设定目标、审核结果并决定最终发布内容，过程中与 ChatGPT、Grok Build、Devin 和 Antigravity 协同开发；均为独立开源项目，非 OpenAI、xAI、Cognition 或 Google 官方产品。
+## 01　打开就能体验
 
----
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://xialuyu5-oss.github.io/zhixu-ai-museum/"><img src="assets/zhixu-ai-museum.webp" alt="知序 AI 科技馆" width="100%"></a><br><strong><a href="https://xialuyu5-oss.github.io/zhixu-ai-museum/">知序 AI 科技馆</a></strong><br>逛六幕互动展览，看 AI 怎样做判断。<br><sub><a href="https://github.com/xialuyu5-oss/zhixu-ai-museum/blob/main/README.zh-CN.md">项目说明</a> · 馆内切换语言</sub></td>
+<td width="50%" valign="top"><a href="https://xialuyu5-oss.github.io/ai-privacy-switches/"><img src="assets/ai-privacy-switches.webp" alt="AI 隐私开关" width="100%"></a><br><strong><a href="https://xialuyu5-oss.github.io/ai-privacy-switches/">AI 隐私开关</a></strong><br>查 68 款 AI 工具的训练和记忆开关。<br><sub><a href="https://github.com/xialuyu5-oss/ai-privacy-switches/blob/main/README.zh-CN.md">项目说明</a> · 23 张截图</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://xialuyu5-oss.github.io/dual-quotient-manual/"><img src="assets/dual-quotient-manual.webp" alt="双商训练手册" width="100%"></a><br><strong><a href="https://xialuyu5-oss.github.io/dual-quotient-manual/">双商训练手册</a></strong><br>做 24 道自评题，挑一项日常练习。<br><sub><a href="https://github.com/xialuyu5-oss/dual-quotient-manual/blob/main/README.zh-CN.md">项目说明</a> · <a href="https://github.com/xialuyu5-oss/dual-quotient-manual/releases/download/v0.4.0/dual-quotient-manual-v0.4.0-windows-x64.zip">Win x64 ZIP</a></sub></td>
+<td width="50%" valign="top"><a href="https://xialuyu5-oss.github.io/clipnest/preview/?lang=zh-CN"><img src="assets/clipnest.webp" alt="ClipNest" width="100%"></a><br><strong><a href="https://xialuyu5-oss.github.io/clipnest/preview/?lang=zh-CN">ClipNest</a></strong><br>预览视频如何下载并在本机合并。<br><sub><a href="https://github.com/xialuyu5-oss/clipnest/blob/main/README.zh-CN.md">项目说明</a> · <a href="https://github.com/xialuyu5-oss/clipnest/releases/tag/v1.4.0-alpha.2">预览版附件</a></sub></td>
+</tr>
+</table>
 
-## 主打界面预览 — [`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)
+## 02　在自己的设备上
 
-<p align="center">
-  <a href="https://github.com/xialuyu5-oss/telepulse-oss">
-    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png?v=2" alt="TelePulse OSS 工作台与 1080P 多线程解析下载界面" />
-  </a>
-  <br />
-  <sub><b>TelePulse OSS</b> — Obsidian Studio 深色桌面工作台（Rust + Tauri v2 + React）：MTProto 与多平台 1080P 解析下载、环回 HTTP 206 边下边播及每日 2 视频本地加密配额。</sub>
-</p>
+<table>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/local-account-manager/blob/main/.github/README.md"><img src="assets/local-account-manager.webp" alt="本地账号管理器" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/local-account-manager/blob/main/.github/README.md">本地账号管理器</a></strong><br>离线保存密码和动态验证码，还能提醒你续费。<br><sub>Flutter · 仅源码 · <a href="https://github.com/xialuyu5-oss/local-account-manager/blob/main/docs/browser-connection.md">浏览器联动</a></sub></td></tr>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/scanworkshop/blob/main/README.md"><img src="assets/scanworkshop.webp" alt="扫描工坊" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/scanworkshop/blob/main/README.md">扫描工坊</a></strong><br>把纸张扫成可搜索的 PDF。裁剪不能代替脱敏。<br><sub>非商业授权 · <a href="https://github.com/xialuyu5-oss/scanworkshop/blob/main/docs/security/advisory-2026-001-crop-text-layer.md">导出风险公告</a></sub></td></tr>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/telepulse-oss/blob/main/README.zh-CN.md"><img src="assets/telepulse-oss.webp" alt="TelePulse OSS" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/telepulse-oss/blob/main/README.zh-CN.md">TelePulse OSS</a></strong><br>整理本地视频，在桌面串流播放 Telegram 媒体。<br><sub>Rust · Tauri 2 · <a href="https://github.com/xialuyu5-oss/telepulse-oss/blob/main/docs/screenshots/01-workbench.png">工作台截图</a></sub></td></tr>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/soma-anatomy-health/blob/main/README.zh-CN.md"><img src="assets/soma-anatomy-health.webp" alt="SOMA" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/soma-anatomy-health/blob/main/README.zh-CN.md">SOMA</a></strong><br>在三维人体上点选一块肌肉，查看相关训练动作。<br><sub>Three.js · WebGL · <a href="https://github.com/xialuyu5-oss/soma-anatomy-health/blob/main/ASSET-LICENSES.md">素材许可</a></sub></td></tr>
+</table>
 
-## 全部公开仓库总览（共 8 个）
+## 03　开发者工具
 
-由于 GitHub 主页默认 Pinned 区域最多只能展示 6 个卡片，这里直接将 `xialuyu5-oss` 下的全部 8 个公开仓库置顶展示在主页最外层，方便一键访问。
+<table>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/chronobridge/blob/main/docs/README.zh-CN.md"><img src="assets/chronobridge.webp" alt="ChronoBridge" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/chronobridge/blob/main/docs/README.zh-CN.md">ChronoBridge</a></strong><br>把同一组输入交给 C++ 和 Rust，比对结果，再逐段迁移。<br><sub>C++ · Rust · <a href="https://github.com/xialuyu5-oss/chronobridge/actions/workflows/differential-miri-ci.yml">验证记录</a></sub></td></tr>
+<tr><td align="center" width="22%"><a href="https://github.com/xialuyu5-oss/colab-gpu-guardian/blob/main/README.zh-CN.md"><img src="assets/colab-gpu-guardian.webp" alt="Colab GPU Guardian" width="76"></a></td><td width="930"><strong><a href="https://github.com/xialuyu5-oss/colab-gpu-guardian/blob/main/README.zh-CN.md">Colab GPU Guardian</a></strong><br>跟踪 Colab 的 GPU 用量，设置预算和空闲停机条件。<br><sub>Python · PowerShell · <a href="https://github.com/xialuyu5-oss/colab-gpu-guardian/commits/main/">最近更新</a></sub></td></tr>
+</table>
 
-### 系统底座、音视频与 GPU 工具
+<details>
+<summary>协作与许可</summary>
 
-| 仓库 | 技术栈 | 核心定位 | 链接 |
-| --- | --- | --- | --- |
-| **[`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)** | Rust · Tauri v2 · React | 纯 Rust MTProto + 多平台 1080P 视频解析/下载与环回 HTTP 206 流播放客户端，内置每日 2 个不同视频的本地加密配额保险箱。 | [进入仓库](https://github.com/xialuyu5-oss/telepulse-oss) · MIT |
-| **[`chronobridge`](https://github.com/xialuyu5-oss/chronobridge)** | Rust · C/C++ | 面向 C/C++ 项目的 9-crate Safe-Rust 零拷贝渐进迁移方案，包含权限隔离 `libloading` 差分模糊测试与 Miri strict-provenance FFI 门禁。 | [进入仓库](https://github.com/xialuyu5-oss/chronobridge) |
-| **[`clipnest`](https://github.com/xialuyu5-oss/clipnest)** | Python · Web · Android | 支持自部署 Web 与 Android 本地运行的跨平台视频下载器（含轻量微信端预览）。 | [进入仓库](https://github.com/xialuyu5-oss/clipnest) · MIT |
-| **[`colab-gpu-guardian`](https://github.com/xialuyu5-oss/colab-gpu-guardian)** | Python · GPU | 可配置 Colab GPU 抢占守护脚本、双心跳保活、防烧卡花费守卫及 Qwen4-35B-A3B vLLM / 双 3090 选型指南。 | [进入仓库](https://github.com/xialuyu5-oss/colab-gpu-guardian) · MIT |
+我负责确定方向、审阅成果和决定发布内容，ChatGPT、Grok Build、Devin 与 Antigravity 参与协作。这些是独立项目，不是 OpenAI、xAI、Cognition 或 Google 的官方产品。使用条件以各仓库许可为准。
 
-### AI 隐私安全、科学展览与交互手册
-
-| 仓库 | 技术栈 | 核心定位 | 链接 |
-| --- | --- | --- | --- |
-| **[`ai-privacy-switches`](https://github.com/xialuyu5-oss/ai-privacy-switches)** | HTML · 中/英/日三语 | 3 秒速查 AI Agent、IDE 与网页对话隐私/记忆/防训练开关全手册，覆盖 26 个产品家族、68 款工具（含 23 张真实截图与 PPT/Excel/TOML）。 | [进入仓库](https://github.com/xialuyu5-oss/ai-privacy-switches) · [在线访问](https://xialuyu5-oss.github.io/ai-privacy-switches/) · MIT |
-| **[`zhixu-ai-museum`](https://github.com/xialuyu5-oss/zhixu-ai-museum)** | HTML · 8 种语言 | 知序 AI 科学馆（ZhiXu AI Science Museum）：6 幕交互式展览，探索 AI 底层机制、能力边界与人类判断力。 | [进入仓库](https://github.com/xialuyu5-oss/zhixu-ai-museum) · [在线访问](https://xialuyu5-oss.github.io/zhixu-ai-museum/) |
-| **[`soma-anatomy-health`](https://github.com/xialuyu5-oss/soma-anatomy-health)** | HTML · WebGL / Three.js | SOMA 3D 人体解剖与健康交互探索器，涵盖 2,914 个解剖结构、肌群联动训练及 A/B 体态成分对比。 | [进入仓库](https://github.com/xialuyu5-oss/soma-anatomy-health) |
-| **[`dual-quotient-manual`](https://github.com/xialuyu5-oss/dual-quotient-manual)** | TypeScript · Next.js | 双商训练手册：18 章交互指南、24 题自测评估与每日训练工坊，支持 9 种语言。 | [进入仓库](https://github.com/xialuyu5-oss/dual-quotient-manual) |
+</details>
